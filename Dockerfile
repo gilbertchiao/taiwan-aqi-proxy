@@ -24,7 +24,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
 
 # --- 階段二:執行 ---
 # alpine 提供 shell 與 wget (供 HEALTHCHECK),體積仍小。
-FROM alpine:3.24
+FROM alpine:3.25
 
 # ca-certificates 供 HTTPS 連線環境部 API;tzdata 讓系統層時區 (TZ) 生效。
 RUN apk add --no-cache ca-certificates wget tzdata && \
